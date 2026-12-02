@@ -1,0 +1,25 @@
+# Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/exe/
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+UpgradeLog*.htm
+
+# Tobii SDK (nicht im Repo, siehe README)
+/Assets/Tobii/
+/Assets/Tobii.meta
+/Assets/TobiiPro/
+/Assets/TobiiPro.meta
